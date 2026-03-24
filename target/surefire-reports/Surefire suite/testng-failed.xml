@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="1" name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="1" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="api.tests.CommentApiTest">
+        <methods>
+          <include name="setupApiSpec"/>
+          <include name="testGetCommentsForPost"/>
+        </methods>
+      </class> <!-- api.tests.CommentApiTest -->
+      <class name="api.tests.UserApiTest">
+        <methods>
+          <include name="setupApiSpec"/>
+          <include name="testGetSingleUserAndValidateSchema"/>
+        </methods>
+      </class> <!-- api.tests.UserApiTest -->
+      <class name="api.tests.JsonSchemaValidationTest">
+        <methods>
+          <include name="testCreateUserSchema"/>
+          <include name="setupApiSpec"/>
+          <include name="testSingleUserSchema"/>
+          <include name="testUserListSchema"/>
+        </methods>
+      </class> <!-- api.tests.JsonSchemaValidationTest -->
+      <class name="api.tests.ReqresCrudTest">
+        <methods>
+          <include name="setupApiSpec"/>
+          <include name="testDeleteUser"/>
+          <include name="testCreateUser"/>
+        </methods>
+      </class> <!-- api.tests.ReqresCrudTest -->
+      <class name="api.tests.ReqresGetTest">
+        <methods>
+          <include name="setupApiSpec"/>
+          <include name="testGetUsersPage1"/>
+          <include name="testGetSingleUser"/>
+          <include name="testGetUsersPage2_CheckDataStructure"/>
+          <include name="testGetUserNotFound"/>
+        </methods>
+      </class> <!-- api.tests.ReqresGetTest -->
+      <class name="api.tests.PostApiTest">
+        <methods>
+          <include name="setupApiSpec"/>
+          <include name="testUpdatePost"/>
+          <include name="testGetSinglePost"/>
+        </methods>
+      </class> <!-- api.tests.PostApiTest -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->

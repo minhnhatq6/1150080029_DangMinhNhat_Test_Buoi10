@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required":["name", "id", "createdAt", "so_dien_thoai"],
+  "properties": {
+    "name": { "type": "string" },
+    "id": { "type": "string" },
+    "createdAt": { "type": "string" },
+    "so_dien_thoai": { "type": "string" }
+  }
+}

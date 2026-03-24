@@ -1,0 +1,101 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 40, Failures: 12, Errors: 0, Skipped: 0, Time elapsed: 32.68 s <<< FAILURE! - in TestSuite
+testGetCommentsForPost(api.tests.CommentApiTest)  Time elapsed: 4.065 s  <<< FAILURE!
+java.lang.AssertionError: 
+1 expectation failed.
+JSON path [0] doesn't match.
+Expected: 
+  Actual: <{postId=1, id=1, name=id labore ex et quam laborum, email=Eliseo@gardner.biz, body=laudantium enim quasi est quidem magnam voluptate ipsam eos
+tempora quo necessitatibus
+dolor quam autem quasi
+reiciendis et nam sapiente accusantium}>
+
+	at api.tests.CommentApiTest.testGetCommentsForPost(CommentApiTest.java:25)
+
+testUserListSchema(api.tests.JsonSchemaValidationTest)  Time elapsed: 0.862 s  <<< FAILURE!
+io.restassured.module.jsv.JsonSchemaValidationException: 
+com.fasterxml.jackson.core.JsonParseException: Unrecognized token 'Hey': was expecting (JSON String, Number, Array, Object or token 'null', 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 4]
+	at api.tests.JsonSchemaValidationTest.testUserListSchema(JsonSchemaValidationTest.java:27)
+Caused by: com.fasterxml.jackson.core.JsonParseException: 
+Unrecognized token 'Hey': was expecting (JSON String, Number, Array, Object or token 'null', 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 4]
+	at api.tests.JsonSchemaValidationTest.testUserListSchema(JsonSchemaValidationTest.java:27)
+
+testSingleUserSchema(api.tests.JsonSchemaValidationTest)  Time elapsed: 0.725 s  <<< FAILURE!
+io.restassured.module.jsv.JsonSchemaValidationException: 
+com.fasterxml.jackson.core.JsonParseException: Unrecognized token 'Hey': was expecting (JSON String, Number, Array, Object or token 'null', 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 4]
+	at api.tests.JsonSchemaValidationTest.testSingleUserSchema(JsonSchemaValidationTest.java:39)
+Caused by: com.fasterxml.jackson.core.JsonParseException: 
+Unrecognized token 'Hey': was expecting (JSON String, Number, Array, Object or token 'null', 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 4]
+	at api.tests.JsonSchemaValidationTest.testSingleUserSchema(JsonSchemaValidationTest.java:39)
+
+testCreateUserSchema(api.tests.JsonSchemaValidationTest)  Time elapsed: 0.678 s  <<< FAILURE!
+java.lang.AssertionError: 
+1 expectation failed.
+Expected status code <201> but was <200>.
+
+	at api.tests.JsonSchemaValidationTest.testCreateUserSchema(JsonSchemaValidationTest.java:54)
+
+testGetSinglePost(api.tests.PostApiTest)  Time elapsed: 0.009 s  <<< FAILURE!
+groovy.json.JsonException: Lexing failed on line: 1, column: 1, while reading '', no possible valid JSON value or punctuation could be recognized.
+	at api.tests.PostApiTest.testGetSinglePost(PostApiTest.java:35)
+
+testUpdatePost(api.tests.PostApiTest)  Time elapsed: 0.878 s  <<< FAILURE!
+groovy.json.JsonException: Lexing failed on line: 1, column: 1, while reading '', no possible valid JSON value or punctuation could be recognized.
+	at api.tests.PostApiTest.testUpdatePost(PostApiTest.java:67)
+
+testDeleteUser(api.tests.ReqresCrudTest)  Time elapsed: 0.382 s  <<< FAILURE!
+java.lang.AssertionError: 
+1 expectation failed.
+Response body doesn't match expectation.
+Expected: (null or an empty string)
+  Actual: {}
+
+	at api.tests.ReqresCrudTest.testDeleteUser(ReqresCrudTest.java:83)
+
+testGetSingleUser(api.tests.ReqresGetTest)  Time elapsed: 0.658 s  <<< FAILURE!
+java.lang.IllegalStateException: 
+Expected response body to be verified as JSON, HTML or XML but content-type 'text/plain' is not supported out of the box.
+Try registering a custom parser using:
+   RestAssured.registerParser("text/plain", <parser type>);
+Content was:
+Hey ya! Great to see you here. Btw, nothing is configured for this request path. Create a rule and start building a mock API.
+
+	at api.tests.ReqresGetTest.testGetSingleUser(ReqresGetTest.java:69)
+
+testGetUserNotFound(api.tests.ReqresGetTest)  Time elapsed: 0.686 s  <<< FAILURE!
+java.lang.AssertionError: 
+1 expectation failed.
+Expected status code <404> but was <200>.
+
+	at api.tests.ReqresGetTest.testGetUserNotFound(ReqresGetTest.java:91)
+
+testGetUsersPage1(api.tests.ReqresGetTest)  Time elapsed: 0.65 s  <<< FAILURE!
+java.lang.IllegalStateException: 
+Expected response body to be verified as JSON, HTML or XML but content-type 'text/plain' is not supported out of the box.
+Try registering a custom parser using:
+   RestAssured.registerParser("text/plain", <parser type>);
+Content was:
+Hey ya! Great to see you here. Btw, nothing is configured for this request path. Create a rule and start building a mock API.
+
+	at api.tests.ReqresGetTest.testGetUsersPage1(ReqresGetTest.java:25)
+
+testGetUsersPage2_CheckDataStructure(api.tests.ReqresGetTest)  Time elapsed: 0.665 s  <<< FAILURE!
+java.lang.IllegalStateException: 
+Expected response body to be verified as JSON, HTML or XML but content-type 'text/plain' is not supported out of the box.
+Try registering a custom parser using:
+   RestAssured.registerParser("text/plain", <parser type>);
+Content was:
+Hey ya! Great to see you here. Btw, nothing is configured for this request path. Create a rule and start building a mock API.
+
+	at api.tests.ReqresGetTest.testGetUsersPage2_CheckDataStructure(ReqresGetTest.java:42)
+
+testGetSingleUserAndValidateSchema(api.tests.UserApiTest)  Time elapsed: 1.023 s  <<< FAILURE!
+groovy.json.JsonException: Lexing failed on line: 1, column: 1, while reading '', no possible valid JSON value or punctuation could be recognized.
+	at api.tests.UserApiTest.testGetSingleUserAndValidateSchema(UserApiTest.java:34)
+

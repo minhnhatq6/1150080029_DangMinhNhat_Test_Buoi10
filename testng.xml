@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="Lab10_FinalProject_Suite" verbose="1" >
+    <test name="JSONPlaceholder_API_Tests" >
+        <classes>
+            <class name="api.tests.PostApiTest" />
+            <class name="api.tests.UserApiTest" />
+            <class name="api.tests.CommentApiTest" />
+        </classes>
+    </test>
+</suite>
